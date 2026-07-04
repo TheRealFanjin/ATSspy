@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    {
+      "id": 1234567,
+      "title": "Software Engineer Intern, Summer 2027",
+      "absolute_url": "https://boards.greenhouse.io/acme/jobs/1234567",
+      "first_published": "2027-01-15T12:00:00+00:00",
+      "updated_at": "2027-02-01T00:00:00+00:00",
+      "location": {"name": "San Francisco, CA"}
+    },
+    {
+      "id": 7654321,
+      "title": "Senior Software Engineer",
+      "absolute_url": "https://boards.greenhouse.io/acme/jobs/7654321",
+      "first_published": null,
+      "updated_at": "2027-03-10T08:30:00+00:00",
+      "location": {"name": "Remote"}
+    }
+  ]
+}

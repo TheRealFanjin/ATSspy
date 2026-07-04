@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+# Run pytest from the project root: `python -m pytest`.
+# pythonpath="." makes the top-level `ATSspy` package importable without an install.
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    {
+      "id": "abc-123",
+      "title": "Backend Engineering Intern",
+      "jobUrl": "https://jobs.ashbyhq.com/acme/abc-123",
+      "publishedAt": "2027-01-20T09:00:00+00:00",
+      "location": "New York, NY",
+      "isListed": true
+    },
+    {
+      "id": "def-456",
+      "title": "Unlisted Draft Role",
+      "jobUrl": "https://jobs.ashbyhq.com/acme/def-456",
+      "publishedAt": "2027-01-21T09:00:00+00:00",
+      "location": "Remote",
+      "isListed": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "lever-1",
+    "text": "Software Engineering Intern",
+    "hostedUrl": "https://jobs.lever.co/acme/lever-1",
+    "createdAt": 1737369600000,
+    "categories": {"location": "Toronto, Canada"}
+  },
+  {
+    "id": "lever-2",
+    "text": "Platform Intern",
+    "hostedUrl": "https://jobs.lever.co/acme/lever-2",
+    "categories": {}
+  }
+]

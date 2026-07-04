@@ -1,0 +1,10 @@
+{
+  "swe_internships_2027": {
+    "clauses": [
+      {"op": "include_any", "field": "title", "terms": ["intern", "internship"]},
+      {"op": "include_any", "field": "title", "terms": ["it", "software engineer", "software development", "software engineering", "swe", "backend", "frontend", "full stack", "platform"]},
+      {"op": "include_any", "field": "title", "terms": ["2027", "summer"]},
+      {"op": "exclude_any", "field": "title", "terms": ["senior", "staff", "principal", "manager", "new grad", "sales", "recruiter", "recruiting", "marketing"]}
+    ]
+  }
+}
