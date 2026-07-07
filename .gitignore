@@ -29,6 +29,7 @@ data/jobs.sqlite3-shm
 data/jobs.sqlite3-wal
 data/health_report.json
 identifier.sqlite
+run.log
 
 # IDE / editor
 .idea/

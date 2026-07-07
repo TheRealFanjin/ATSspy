@@ -11,6 +11,7 @@ from ATSspy import config
 from ATSspy.filtering import (
     _contains_term,
     _op_exclude_any,
+    _op_exclude_any_unless,
     _op_include_any,
     load_rules,
     matches,
@@ -65,6 +66,25 @@ def test_include_any_false_when_none_match():
 def test_exclude_any_is_inverse_of_include():
     assert _op_exclude_any("senior engineer", ["senior", "staff"]) is False
     assert _op_exclude_any("software intern", ["senior", "staff"]) is True
+
+
+def test_exclude_any_unless_rejects_pure_foreign():
+    assert _op_exclude_any_unless("toronto, canada", ["canada"], ["us"]) is False
+
+
+def test_exclude_any_unless_keeps_when_override_present():
+    # Foreign country present, but so is a US signal — keep it.
+    assert _op_exclude_any_unless("remote us; toronto, canada", ["canada"], ["us"]) is True
+
+
+def test_exclude_any_unless_keeps_when_no_foreign_term():
+    # No listed country at all (bare city) — nothing to exclude, so keep.
+    assert _op_exclude_any_unless("raleigh", ["canada"], ["us"]) is True
+
+
+def test_exclude_any_unless_override_is_word_bounded():
+    # "us" must not match inside "Belarus"; with no US signal the foreign row drops.
+    assert _op_exclude_any_unless("minsk, belarus", ["belarus"], ["us"]) is False
 
 
 # ---------------------------------------------------------------------------
